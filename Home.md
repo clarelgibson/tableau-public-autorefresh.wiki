@@ -5,3 +5,7 @@ The R script in this example creates a dataset that changes each time the script
 The end product for this tutorial (the Tableau Public dashboard) can be found [here](https://public.tableau.com/views/TableauPublicAuto-Refresh/Dashboard?:language=en-GB&:display_count=n&:origin=viz_share_link).
 
 I would like to give credit to [R by R(yo)](https://www.r-bloggers.com/author/r-by-ryo/) whose [intuitive article](https://www.r-bloggers.com/2021/09/creating-a-data-pipeline-with-github-actions-the-googledrive-package-for-the-canadian-premier-league-soccer-data-initiative/) on building a data pipeline with Github Actions and the `googledrive` package helped guide this project.
+
+# Steps in the workflow
+1. Getting started
+2. Set-up Google services
