@@ -1,4 +1,4 @@
-[◀︎ Go to previous step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki)
+[◀︎ Back to Home](https://github.com/clarelgibson/tableau-public-autorefresh/wiki)
 
 This project assumes that you will use Github for version control, which means that you will be able to take advantage of Github Actions to automate your pipeline.
 
