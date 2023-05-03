@@ -7,5 +7,5 @@ The end product for this tutorial (the Tableau Public dashboard) can be found [h
 I would like to give credit to [R by R(yo)](https://www.r-bloggers.com/author/r-by-ryo/) whose [intuitive article](https://www.r-bloggers.com/2021/09/creating-a-data-pipeline-with-github-actions-the-googledrive-package-for-the-canadian-premier-league-soccer-data-initiative/) on building a data pipeline with Github Actions and the `googledrive` package helped guide this project.
 
 # Steps in the workflow
-1. Getting started
-2. Set-up Google services
+1. [Getting started](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Getting-started)
+2. [Set-up Google services](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-workflow)
