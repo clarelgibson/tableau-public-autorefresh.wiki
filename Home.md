@@ -10,13 +10,14 @@ I would like to give credit to [R by R(yo)](https://www.r-bloggers.com/author/r-
 This project assumes that you will use Github for version control, which means that you will be able to take advantage of Github Actions to automate your pipeline.
 
 ## Create or fork a repository for your project
-You can choose whether to start completely from scratch with a fresh repository or fork this one and adapt it to your needs.
+You can choose whether to start completely from scratch with a fresh repository or fork [this one](https://github.com/clarelgibson/tableau-public-autorefresh) and adapt it to your needs.
 
 1. Give your repository a name and description.
 2. Initialise with a `.gitignore` template for R and (optionally) a README and license. 
 3. Depending on your preferred ways of working, you may want to create a new branch at this point (e.g. a `dev` branch) to build out your initial workflow before pushing to `main`.
 
-## Software requirements
+## Requirements
+### Software
 
 * R (this project was built using R 4.2.1)
 * RStudio/Posit or another IDE for coding in R
@@ -24,8 +25,19 @@ You can choose whether to start completely from scratch with a fresh repository 
   * `googledrive`
   * `googlesheets4`
 
-## Service requirements
+### Services
 
 * A [Google](https://google.com) account
 * A [Github](https://www.github.com) account
 * A [Tableau Public](https://public.tableau.com) account
+
+### Knowledge
+
+* Working knowledge of R for manipulating data
+* Git and Github for version control (don't worry if you don't know anything about Github Actions)
+* Working knowledge of Tableau for building dashboards
+
+## Set-up Google services
+This project uses [Google Drive](https://drive.google.com) to store the data needed for the project and [Google Cloud Platform](https://console.cloud.google.com/) for automated authentication (so that when your scripts run themselves on a schedule, they can log in to your Google account without you being physically present).
+
+1. Navigate to [google.com](https://google.com) and sign in to the account you wish to use for this project.
