@@ -1,3 +1,5 @@
+Previous step: [Home](https://github.com/clarelgibson/tableau-public-autorefresh/wiki)
+
 This project assumes that you will use Github for version control, which means that you will be able to take advantage of Github Actions to automate your pipeline.
 
 # Create or fork a repository for your project
@@ -28,3 +30,5 @@ You can choose whether to start completely from scratch with a fresh repository 
 * Working knowledge of R for manipulating data
 * Git and Github for version control (don't worry if you don't know anything about Github Actions)
 * Working knowledge of Tableau for building dashboards
+
+Next step: [Set-up Google services](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-services)
