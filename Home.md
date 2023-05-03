@@ -12,9 +12,11 @@ This project assumes that you will use Github for version control, which means t
 ## Create or fork a repository for your project
 You can choose whether to start completely from scratch with a fresh repository or fork [this one](https://github.com/clarelgibson/tableau-public-autorefresh) and adapt it to your needs.
 
-1. Give your repository a name and description.
-2. Initialise with a `.gitignore` template for R and (optionally) a README and license. 
-3. Depending on your preferred ways of working, you may want to create a new branch at this point (e.g. a `dev` branch) to build out your initial workflow before pushing to `main`.
+1. If you are creating a repository from scratch:
+   * Give your repository a name and description.
+     ![Screen shot of repository creation page](./assets/img/shot01)
+   * Initialise with a `.gitignore` template for R and (optionally) a README and license. 
+2. Depending on your preferred ways of working, you may want to create a new branch at this point (e.g. a `dev` branch) to build out your initial workflow before pushing to `main`.
 
 ## Requirements
 ### Software
