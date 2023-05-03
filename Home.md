@@ -8,4 +8,4 @@ I would like to give credit to [R by R(yo)](https://www.r-bloggers.com/author/r-
 
 # Steps in the workflow
 1. [Getting started](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Getting-started)
-2. [Set-up Google services](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-workflow)
+2. [Set-up Google services](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-services)
