@@ -16,10 +16,26 @@ This project uses [Google Drive](https://drive.google.com) to store the data nee
 
 </br>
 
-3. On the left-hand menu sidebar, click on [IAM and admin](https://console.cloud.google.com/iam-admin). You may need to click on the **Navigation menu** icon at the top left of the screen to open the sidebar.
+3. On the left-hand menu sidebar, hover over [IAM and admin](https://console.cloud.google.com/iam-admin) to open its sub-menu. You may need to click on the **Navigation menu** icon at the top left of the screen to open the sidebar.
 
-    Identity and Access Management (IAM) allows you to authorise who can take action on specific resources, giving you full control and visibility to manage Google Cloud resources centrally. 
+    > Identity and Access Management (IAM) allows you to authorise who can take action on specific resources, giving you full control and visibility to manage Google Cloud resources centrally. 
 
 <img src="./assets/img/shot04.png" alt="Google Cloud Platform landing page with IAM and admin button highlighted" width="1000">
 
 </br>
+
+4. Click on [Create a project](https://console.cloud.google.com/iam-admin/projects/create) to create a new project.
+
+<img src="./assets/img/shot05.png" alt="Google Cloud Platform landing page with Create a project button highlighted" width="1000">
+
+</br>
+
+5. Give your project a name that states its purpose. The purpose of this project will be to allow automated authentication with Google Drive, and you will be able to use this Google Cloud project across many of your data analysis projects, so you may wish to choose a name like `google-drive-authentication`.
+
+    The system will suggest a [Project ID](https://support.google.com/googleapi/answer/7014113?hl=en&ref_topic=7014522&sjid=16431789209184974954-EU) for your project. You can choose to accept the suggestion or edit it to something more memorable for you. I chose to set the **Project ID** to be the same as the **Project Name**. You can leave the **Location** field set to "No organisation" and click **Create**.
+
+<img src="./assets/img/shot06.png" alt="Google Cloud Platform new project set-up page" width="1000">
+
+</br>
+
+6. Next, you need to create a **Service account** for this project.
