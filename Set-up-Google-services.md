@@ -5,14 +5,14 @@ This project uses [Google Drive](https://drive.google.com) to store the data nee
 # Sign in to Google
 Navigate to [google.com](https://google.com) and sign in to the account you wish to use for this project. I have a Google account that I use solely for data science work and which is not linked to any of my personal emails or files.
 
-<img src="./assets/img/shot03.png" alt="Google sign in screen" width="1000">
+<img src="./assets/img/shot03.png" alt="Google sign in screen">
 
 </br>
 
 # Go to Google Cloud Platform
 Now navigate to [Google Cloud Platform Console](https://console.cloud.google.com) to enter your GCP console. You should see a screen that looks like the one below. However, if you have ever previously created a project, your screen may look a little different and display the landing page for the last project you accessed.
 
-<img src="./assets/img/shot02.png" alt="Google Cloud Platform landing page" width="1000">
+<img src="./assets/img/shot02.png" alt="Google Cloud Platform landing page">
 
 </br>
 
@@ -21,14 +21,14 @@ On the left-hand menu sidebar, hover over [IAM and admin](https://console.cloud.
 
 > Identity and Access Management (IAM) allows you to authorise who can take action on specific resources, giving you full control and visibility to manage Google Cloud resources centrally. 
 
-<img src="./assets/img/shot04.png" alt="Google Cloud Platform landing page with IAM and admin button highlighted" width="1000">
+<img src="./assets/img/shot04.png" alt="Google Cloud Platform landing page with IAM and admin button highlighted">
 
 </br>
 
 # Create a project
 Click on [Create a project](https://console.cloud.google.com/iam-admin/projects/create) to create a new project.
 
-<img src="./assets/img/shot05.png" alt="Google Cloud Platform landing page with Create a project button highlighted" width="1000">
+<img src="./assets/img/shot05.png" alt="Google Cloud Platform landing page with Create a project button highlighted">
 
 </br>
 
@@ -36,7 +36,7 @@ Give your project a name that states its purpose. The purpose of this project wi
 
 The system will suggest a [Project ID](https://support.google.com/googleapi/answer/7014113?hl=en&ref_topic=7014522&sjid=16431789209184974954-EU) for your project. You can choose to accept the suggestion or edit it to something more memorable for you. I chose to set the **Project ID** to be the same as the **Project Name**. You can leave the **Location** field set to "No organisation" and click **Create**.
 
-<img src="./assets/img/shot06.png" alt="Google Cloud Platform new project set-up page" width="1000">
+<img src="./assets/img/shot06.png" alt="Google Cloud Platform new project set-up page">
 
 </br>
 
