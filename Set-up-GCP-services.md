@@ -93,3 +93,22 @@ Make sure that the **Key type** is set to `JSON` then click **CREATE**.
 You will see a message box and the JSON file will download to your computer. Store the file in a secure space, where it will not be uploaded to a public repository on GitHub. You can do this by adding it to your `.gitignore` file or by making it an environment variable.
 
 # Enable Google Drive API
+Go back to the main navigation sidebar, hover over [APIs and services](https://console.cloud.google.com/apis) and then click on [Library](https://console.cloud.google.com/apis/library).
+
+<img src="./assets/img/shot16.png" alt="APIs and Services Library button">
+
+</br>
+
+From the library scroll down or search for `Google Drive API` and click on it.
+
+<img src="./assets/img/shot18.png" alt="Google Drive API button">
+
+</br>
+
+On the next screen click **ENABLE**.
+
+<img src="./assets/img/shot17.png" alt="Google Drive API Enable button">
+
+</br>
+
+[▶︎ Next step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-Drive-services)
