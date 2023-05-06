@@ -77,3 +77,19 @@ From the **Service account details** page, click on [KEYS](https://console.cloud
 <img src="./assets/img/shot12.png" alt="Service account details with Keys button highlighted">
 
 </br>
+
+Click on **ADD KEY** and **Create new key**.
+
+<img src="./assets/img/shot14.png" alt="Create a new key button">
+
+</br>
+
+Make sure that the **Key type** is set to `JSON` then click **CREATE**.
+
+<img src="./assets/img/shot15.png" alt="Create a private key message box">
+
+</br>
+
+You will see a message box and the JSON file will download to your computer. Store the file in a secure space, where it will not be uploaded to a public repository on GitHub. You can do this by adding it to your `.gitignore` file or by making it an environment variable.
+
+# Enable Google Drive API
