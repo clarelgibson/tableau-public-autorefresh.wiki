@@ -41,4 +41,39 @@ The system will suggest a [Project ID](https://support.google.com/googleapi/answ
 </br>
 
 # Create a service account
-Next, you need to create a **Service account** for this project.
+Next, you need to create a **Service account** for this project. Click on [Service account](https://console.cloud.google.com/iam-admin/serviceaccounts) under [IAM and admin](https://console.cloud.google.com/iam-admin).
+
+<img src="./assets/img/shot07.png" alt="Google Cloud Platform landing page with Service account button highlighted">
+
+</br>
+
+Click on **CREATE SERVICE ACCOUNT**.
+
+<img src="./assets/img/shot08.png" alt="Service account page with Create service account button highlighted">
+
+</br>
+
+Fill out the service account details. Give the account a descriptive name like `gdrive-service-account` and a description of what the service account will be used for, e.g. `Automated access to Google Drive`.
+
+<img src="./assets/img/shot09.png" alt="Service account creation page">
+
+</br>
+
+Click **CREATE AND CONTINUE**, then grant the service account the role of `Owner`.
+
+<img src="./assets/img/shot10.png" alt="Service account grant access page">
+
+</br>
+
+At this point you can click on **DONE**. Click on your newly created service account from the project page. The email you see listed is something you will need later on, so keep a copy of it somewhere.
+
+<img src="./assets/img/shot13.png" alt="Service account details on project page">
+
+</br>
+
+# Create a key
+From the **Service account details** page, click on [KEYS](https://console.cloud.google.com/iam-admin/serviceaccounts/details/102597231545428100621/keys) to create a new key.
+
+<img src="./assets/img/shot12.png" alt="Service account details with Keys button highlighted">
+
+</br>
