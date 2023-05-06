@@ -1,1 +1,2 @@
+## Disclaimer
 This repository and its accompanying wiki were created in May 2023 by me, [Clare Gibson](https://www.github.com/clarelgibson). To the best of my knowledge, this information was correct at the time of writing but the products and services referenced may have changed since publication. Content is licensed under the CC0 1.0 Universal licence. See [LICENSE](https://github.com/clarelgibson/tableau-public-autorefresh/blob/main/LICENSE) for details.
