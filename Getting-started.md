@@ -31,4 +31,4 @@ You can choose whether to start completely from scratch with a fresh repository 
 * Git and Github for version control (don't worry if you don't know anything about Github Actions)
 * Working knowledge of Tableau for building dashboards
 
-[▶︎ Next step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-services)
+[▶︎ Next step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-GCP-services)
