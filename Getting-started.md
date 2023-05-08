@@ -19,6 +19,7 @@ You can choose whether to start completely from scratch with a fresh repository 
   * `googledrive`
   * `googlesheets4`
   * `renv`
+  * `usethis`
 
 ## Services
 

@@ -31,4 +31,4 @@ In the message box, where it says **Add people and groups**, type in the service
 </br>
 </br>
 
-[▶︎ Next step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-GitHub-Actions)
+[▶︎ Next step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-R-script)

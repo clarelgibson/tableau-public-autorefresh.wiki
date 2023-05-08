@@ -10,3 +10,4 @@ I would like to give credit to [R by R(yo)](https://www.r-bloggers.com/author/r-
 1. [Getting started](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Getting-started)
 2. [Set-up Google services](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-GCP-services)
 3. [Set-up Google Drive services](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-Drive-services)
+4. [Set-up R script](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-R-script)
