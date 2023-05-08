@@ -1,0 +1,1 @@
+[◀︎ Previous step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-GitHub-Actions)
