@@ -18,6 +18,7 @@ You can choose whether to start completely from scratch with a fresh repository 
 * R packages:
   * `googledrive`
   * `googlesheets4`
+  * `renv`
 
 ## Services
 

@@ -110,5 +110,6 @@ On the next screen click **ENABLE**.
 <img src="./assets/img/shot17.png" alt="Google Drive API Enable button">
 
 </br>
+</br>
 
 [▶︎ Next step](https://github.com/clarelgibson/tableau-public-autorefresh/wiki/Set-up-Google-Drive-services)
